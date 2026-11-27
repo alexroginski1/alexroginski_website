@@ -6,11 +6,14 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "dev:lan": "next dev -H 0.0.0.0",
+    "botc:sim": "tsc src/app/botc/_lib/simulate.ts --outDir node_modules/.cache/botc-sim --module commonjs --target es2020 --skipLibCheck --esModuleInterop && node node_modules/.cache/botc-sim/simulate.js"
   },
   "dependencies": {
     "leaflet": "^1.9.4",
     "next": "^15.3.0",
+    "peerjs": "^1.5.5",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "react-leaflet": "^5.0.0"
