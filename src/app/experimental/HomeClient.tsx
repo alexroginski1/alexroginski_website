@@ -54,8 +54,6 @@ const LINES: Line[] = [
   { text: '---------------', font: 'moms' },
   { text: 'ACCOUNT SUMMARY', font: 'rough' },
   { text: '  SF STUFF TO DO', href: '/stuff_to_do', font: 'moms', newTab: true },
-  { text: '  APP BLOCKER SETUP', href: '/screenzen_iphone', font: 'moms' },
-  { text: '  BLOOD ON THE CLOCKTOWER', href: '/botc', font: 'moms' },
   { text: '---------------', font: 'moms' },
   { text: '  LINKEDIN', href: 'https://linkedin.com/in/alex-roginski-68b40219a', font: 'moms' },
   { text: '  GITHUB', href: 'https://github.com/alexroginski1', font: 'moms' },
