@@ -6,13 +6,12 @@ folder: thoughts
 draft: false
 featured: true
 ---
-By default, phones are distraction machines. Buzzing and notifying all the time.
+By default, phones are distraction machines.
 Social media algorithms are so effective at stealing our evenings and time for passion projects.
-This is a tutorial for reclaiming your time and focus by eliminating notifications and blocking apps/websites. It will take less than 10 minutes and save you countless hours. 
-I hope it helps you.
-
+This tutorial will help you relaim your time and focus by eliminating notifications and blocking apps/websites. 
+It takes 10 minutes and saves you countless hours. 
 ## Intro
-I recently went home for Thanksgiving and found myself returning to old habits from high school, like scrolling reels late into the evening and watching YouTube videos over lunch. I hadn't done these in months since I had installed an app blocking app. However, I deleted the app over some privacy concerns but hadn't found an alternative, so I had no app blocks enabled. I also had a Windows machine with no built-in app blocking. 
+I recently went home for Thanksgiving and found myself returning to old habits from high school, like scrolling reels late into the night and watching YouTube videos over lunch. I hadn't done these in months since I had installed an app blocking app. However, I deleted the app over some privacy concerns but hadn't found an alternative, so I had no app blocks enabled. I also had a Windows machine with no built-in app blocking. 
 
 This post covers a step-by-step tutorial for the following:
 1. **IPhone: Block specific apps**
@@ -38,14 +37,11 @@ This guide shows you how to block specific apps and websites for IPhone. You can
 ## 2. IPhone: Quieter notifications
 **Goals**
 1. **No notifications on lock screen**: No notifications upon opening my phone. The lock screen only shows the date and time. Once I swipe up, I will see all notifications.
-I initially found this difficult, since I missed some texts, but once I got used to it, it was nice to not constantly get distracted by a group chat.
+I initially found this difficult, since I missed some texts, but once I got used to it, it was nice to not constantly get distracted by a group chat or random apps.
 2. **No unnecessary notifications**: No annoying Messenger messages or other spam.
 3. **No popups while using phone**: When I am using my phone, I do not want any popups at the top of the screen distracting me (e.g. a text message). When I check for notifications, it's an intentional swipe-down to see the Notification Center. 
 4. **No sounds or vibrations**: My phone should only ever make sounds or vibrate if I'm getting a call or my morning alarm is ringing.
 5. **No phone calls from non-contacts**: No spam calls. I turn this off if I'm expecting a call from an unknown numbers. You could also do **scheduled call blocking for non-contacts**
-
-
-
 
 **Tutorial**
 1. Always keep your ringer on. For the latest IPhones, that's the top button on the left side of the device. For older devices, it's a switch.
@@ -56,8 +52,9 @@ I initially found this difficult, since I missed some texts, but once I got used
 6. **No unnecessary notifications**: Go through the list of apps and identify any apps that give you unnecessary notifications. Tap on it and toggle off "Allow Notifications"
 7. **No popups while using phone**: For all apps, under the "Alerts" section, toggle off "Banners". This will prevent distracting banners from appearing while you're using your phone. 
 8. **No sounds or vibrations**: for all apps except Phone and FaceTime, toggle off "Sounds". 
-    1. **No text sounds**: In the Settings app bottom bar, search for "Sounds". Tap the option "Sounds & Haptics"
-    2. Find the option "Text Tone" and set it to "None".
+    1. **No text sounds or vibrations**: In the Settings app bottom bar, search for "Sounds". Tap the option "Sounds & Haptics"
+    2. For the top option "Haptics", set it to "None"
+    3. Return to previous page and set the option "Text Tone" to "None".
 9. **No phone calls from non-contacts**: in the "Settings" app bottom bar, search for "Phone" and tap on the option "Phone". Scroll down to section "Screen Unknown Callers" and set this to "Silence". When you're expecting a call from an unknown caller, you can set this to "Never". 
     - **scheduled call blocking for non-contacts**
     1.  In the "Settings" app bottom bar, search for "Do Not Disturb". 
