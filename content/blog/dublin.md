@@ -1,6 +1,6 @@
 ---
 title: dublin
-date: 2026-12-1
+date: 2026-12-01
 description: 
 folder: poetry
 draft: false
@@ -22,20 +22,21 @@ rustle feathers, bounce around.
 whispered, leaned in: 'you are most welcome,
 but far smaller than a compass.
 no seeds in summer.
-no draught fresh sipping'
-little flap. 'we are yeastlonging.
+no draught freshsipping'
+littleflap. 'we are yeastlonging.
 bring feed and canteen.
 so parched, buy me a drink?'
-'hey barman, get this birp a sip'
+'bey barman, bet this bird a bip'
 he bumbles over brambling,
 and before a tap-to-pay
-for bevs long cleaved from this hoppy ice sheet,
+for bevs cleaved from this hoppy ice sheet,
 takes a wap at my dear friend
 she flits up, down the bar, out the door.
-i am north now, schlumpingwaterlogged.
-dublin a sad whimper, and you, searching the latitude
-my lost eyes on tree tops, tossed feed, your flitterwing
+am I north now, schlumping waterlogged.
+dublin a sad whimper, longitude's a ladder,
+east eyes on tree tops, flung feed, your flitterwing
 no, a branch.
-boots grey.
-wait here.
+
+bootsgrey.
+waithere.
 
