@@ -25,7 +25,7 @@ you learn in stride
 but the hurt and empty hesitate
 
 no you're full of life
-they cause in long halls
+they pause in long halls
 sure that this is for them
 but not of them
 dishes discarded

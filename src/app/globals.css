@@ -1278,6 +1278,7 @@
 .blog-item { display: block; padding: 0.4rem 0; border-bottom: 1px solid #e7e5e4; line-height: 1.4; }.blog-item span { display: block; color: #57534e; }
 .blog article { margin-top: 2rem; font-size: 1.1rem; line-height: 1.6; }
 .blog article > * + * { margin-top: 0; }
+.blog article p { white-space: pre-wrap; } /* keep runs of spaces in poems */
 .blog article h2, .blog article h3 { scroll-margin-top: 1.5rem; }
 .blog article h2 { margin-top: 2rem; }
 .blog article h3 { margin-top: 1.25rem; }
