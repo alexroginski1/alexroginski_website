@@ -43,7 +43,7 @@ all was quiet
 like the days under the earth
 
 one decade
-it was an ocassional worm
+it was an occasional worm
 and my thoughts
 blistering
 

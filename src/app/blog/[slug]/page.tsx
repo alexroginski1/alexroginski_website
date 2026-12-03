@@ -2,7 +2,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
-import Footer from '@/components/Footer'
 import { formatDate, getAllPosts, getOutline, getPost, renderMarkdown } from '../_lib/posts'
 
 export const dynamicParams = false
@@ -41,7 +40,6 @@ export default async function BlogPost({ params }: Props) {
         <small>{formatDate(post.date)}</small>
         <article dangerouslySetInnerHTML={{ __html: renderMarkdown(post.content) }} />
       </main>
-      <Footer />
     </>
   )
 }
