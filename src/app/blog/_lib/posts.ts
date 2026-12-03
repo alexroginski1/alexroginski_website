@@ -112,4 +112,9 @@ export const getOutline = (md: string) =>
 
 /** "November 29, 2026" */
 export const formatDate = (date: string) =>
-  date ? new Date(`${date}T12:00:00Z`).toLocaleDateString('en-US', { month: 'long', day: 'numeric', timeZone: 'UTC' }) : ''
+  date ? new Date(`${date}T12:00:00Z`).toLocaleDateString('en-US', {
+    month: 'long',
+    day: 'numeric',
+    year: date.startsWith(String(new Date().getFullYear())) ? undefined : 'numeric',
+    timeZone: 'UTC',
+  }) : ''
