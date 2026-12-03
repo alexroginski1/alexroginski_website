@@ -1275,8 +1275,7 @@
 .blog h1 { margin: 2rem 0 0.25rem; font-size: 2rem; }
 .blog h2 { margin-top: 2.5rem; }
 .blog small { display: block; color: #78716c; }
-.blog-item { display: block; padding: 1rem 0; border-bottom: 1px solid #e7e5e4; }
-.blog-item span { display: block; color: #57534e; }
+.blog-item { display: block; padding: 0.4rem 0; border-bottom: 1px solid #e7e5e4; line-height: 1.4; }.blog-item span { display: block; color: #57534e; }
 .blog article { margin-top: 2rem; font-size: 1.1rem; line-height: 1.6; }
 .blog article > * + * { margin-top: 0; }
 .blog article h2, .blog article h3 { scroll-margin-top: 1.5rem; }

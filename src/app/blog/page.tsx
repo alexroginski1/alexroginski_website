@@ -2,13 +2,14 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import Footer from '@/components/Footer'
-import { formatDate, getPosts } from './_lib/posts'
+import { getPosts } from './_lib/posts'
 
 export const metadata: Metadata = { title: 'Blog' }
 
 export default function BlogIndex() {
   const posts = getPosts()
-  const folders = [...new Set(posts.map((p) => p.folder))]
+  // "thoughts" first, then the rest in post order
+  const folders = [...new Set(posts.map((p) => p.folder))].sort((a, b) => Number(b === 'thoughts') - Number(a === 'thoughts'))
 
   return (
     <>
@@ -24,7 +25,6 @@ export default function BlogIndex() {
               .map((p) => (
                 <Link key={p.slug} href={`/blog/${p.slug}/`} className="blog-item">
                   <strong>{p.title}</strong>
-                  <small>{formatDate(p.date)}</small>
                   {p.description && <span>{p.description}</span>}
                 </Link>
               ))}
