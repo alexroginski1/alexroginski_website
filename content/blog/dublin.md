@@ -11,7 +11,7 @@ irish draughtbird caught surprised deckedoverbarstool
 supplelocks sideways guiness accent
 'i've been dreaming of bogtromping through wales'
 'summer or winter' she chirps
-'both, over and over, once again
+'both, over and over
 till rubber boots wear grey,
 chilled swampfilled sock
 fillet fiber longside

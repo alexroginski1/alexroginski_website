@@ -40,14 +40,14 @@ a life watching soccer, celebrate
 saunter crowd crush DMZ
 vasily, you shouldn't have
 fervent browns
-history hinges on single second
+history hinges on single second soviet sub
 still blacksmokers seething
 on and on
 yes or no
 but no
 foolish boy
 think outside your skin
-all the skin never unmade
+all the beds unmade
 bladders unfilled
 planter boxes
 rainy days
