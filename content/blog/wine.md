@@ -41,7 +41,7 @@ mourning something left or leaving
 a saunter or sprint
 from carillo with crumpled napkin poetry 
 tell me why i hurt at kindness
-quiet     train        blistered    hands     cupping  redness     dad    mom  mike             or masood
+quiet     train        blistered    hands     cupping  redness     dad    mom  mike             masood
 stained maroon for who
 a hand, my shoulder:
 we will make you great

@@ -10,10 +10,10 @@ export const metadata: Metadata = {
 }
 
 export default function Home() {
-  // Posts with "featured: true" are listed, indented, where home.md has the "featured posts" comment.
+  // Posts with "featured: true" are listed where home.md has the "featured posts" comment.
   const featured = getPosts()
     .filter((p) => p.featured)
-    .map((p) => `    - [${p.title}](/blog/${p.slug}/)`)
+    .map((p) => `- [${p.title}](/blog/${p.slug}/)`)
     .join('\n')
   const md = fs
     .readFileSync(path.join(process.cwd(), 'content', 'home.md'), 'utf8')

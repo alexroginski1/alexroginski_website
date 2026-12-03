@@ -3,7 +3,6 @@
 
 
 - [SF stuff to do](/stuff_to_do/)
-- [Blog](/blog/)
 <!-- featured posts (featured: true at the top of the post) are listed here automatically -->
 
 

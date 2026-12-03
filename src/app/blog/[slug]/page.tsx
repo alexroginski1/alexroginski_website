@@ -1,8 +1,8 @@
 // /blog/<slug> — one post, from content/blog/<slug>.md
 import type { Metadata } from 'next'
-import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { formatDate, getAllPosts, getOutline, getPost, renderMarkdown } from '../_lib/posts'
+import PostBackLink from '../_components/PostBackLink'
 
 export const dynamicParams = false
 
@@ -35,7 +35,7 @@ export default async function BlogPost({ params }: Props) {
         </nav>
       )}
       <main className="blog">
-        <Link href="/blog/" className="std-back-link">← All posts</Link>
+        <PostBackLink />
         <h1>{post.title}</h1>
         <small>{formatDate(post.date)}</small>
         <article dangerouslySetInnerHTML={{ __html: renderMarkdown(post.content) }} />
